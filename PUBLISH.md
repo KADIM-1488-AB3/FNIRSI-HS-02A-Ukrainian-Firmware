@@ -1,8 +1,5 @@
-# Публікація Beta 1.1
+# Публікація готової прошивки
 
-## Два варіанти
+У цій гілці публікується готовий [архів](downloads/FNIRSI_HS02A_UKR_Beta_1.1_FULL.zip). Перед заміною звірте SHA‑256 ZIP і BIN з [README](README.md) та [протоколом тестування](beta-1.1/TEST_REPORT.md). Не підміняйте протестований BIN без повторної перевірки на пристрої.
 
-- [`main`](https://github.com/KADIM-1488-AB3/FNIRSI-HS-02A-Ukrainian-Firmware/tree/main): патч і документація для самостійної збірки з власного заводського BIN.
-- [`full-firmware`](https://github.com/KADIM-1488-AB3/FNIRSI-HS-02A-Ukrainian-Firmware/tree/full-firmware): готовий ZIP із протестованим локалізованим BIN та протоколом 9/9 PASS.
-
-Патч і готовий ZIP мають давати однаковий BIN. Перед публікацією звіряйте SHA‑256 образу з [протоколом тестування](beta-1.1/TEST_REPORT.md). Результат 9/9 стосується одного фізичного пристрою на базі V2.1.1_260112; не подавайте його як підтвердження для всіх ревізій.
+Патч підтримується окремо у [`main`](https://github.com/KADIM-1488-AB3/FNIRSI-HS-02A-Ukrainian-Firmware/tree/main).
