@@ -1,14 +1,44 @@
 {
   "model": "FNIRSI HS-02A",
   "base_version": "V2.1.1_260112",
-  "release": "v1.1.0-beta.1",
-  "status": "hardware regression tests 9/9 PASS as reported by maintainer; single tested device",
+  "status": "experimental, not hardware tested",
   "original": "APP_HS_02A_V2.1.1_260112.bin",
-  "output": "APP_HS_02A_V2.1.1_260112_UKR_BETA_1.1.bin",
+  "output": "APP_HS_02A_V2.1.1_260112_UKR_BETA_1.1_EXPERIMENTAL.bin",
   "size": 71724,
   "sha256_original": "b55bfb2dce6776fc0ca9d862250426d1daa26736d6c796b9b961ee5d9eee289f",
   "sha256_ukr": "f70a1d760e22109babb22bfc68d46bee0164fa511a6c033105910ca4b9710528",
-  "font": "Arimo Regular (Arial-compatible), 1-bit raster",
+  "font": "Arimo Regular (Arial metric-compatible substitute), monochrome rasterization",
+  "font_mapping": {
+    "А": "A",
+    "В": "B",
+    "Е": "E",
+    "І": "I",
+    "К": "K",
+    "М": "M",
+    "Н": "H",
+    "О": "O",
+    "Р": "P",
+    "С": "C",
+    "Т": "T",
+    "Х": "X",
+    "Є": "a",
+    "Б": "b",
+    "Г": "d",
+    "Д": "e",
+    "Ж": "g",
+    "З": "i",
+    "И": "j",
+    "Й": "k",
+    "Л": "l",
+    "П": "n",
+    "У": "o",
+    "Ц": "p",
+    "Ч": "q",
+    "Ш": "r",
+    "Ь": "t",
+    "Ю": "u",
+    "Я": "v"
+  },
   "table_addresses_file_offsets": {
     "6x12": "0xA6D6",
     "8x16": "0xAB4A"
@@ -19,730 +49,1437 @@
     "font_6x12": 290,
     "font_8x16": 441
   },
-  "string_count": 46,
-  "glyph_count_each_font": 43,
-  "range_count": 179,
   "ranges": [
     {
       "offset": 9512,
-      "new": "6941652e20543a0000"
+      "kind": "text",
+      "description": "Set TEMP: -> ЗАД. Т:",
+      "original": "5365742054454d503a000000",
+      "new": "6941652e20543a0000000000",
+      "changed": 9
     },
     {
-      "offset": 10669,
-      "new": "42544f6e4f546f67482e000000"
+      "offset": 10668,
+      "kind": "text",
+      "description": "Adaptive power -> АВТОПОТУЖН.",
+      "original": "416461707469766520706f7765720000",
+      "new": "4142544f6e4f546f67482e0000000000",
+      "changed": 13
     },
     {
       "offset": 11428,
-      "new": "4b4f504f544b452069414d2e00"
+      "kind": "text",
+      "description": "Short circuit -> КОРОТКЕ ЗАМ.",
+      "original": "53686f72742063697263756974000000",
+      "new": "4b4f504f544b452069414d2e00000000",
+      "changed": 13
     },
     {
       "offset": 11444,
-      "new": "4d416c412048416e502e00"
+      "kind": "text",
+      "description": "Low voltage -> МАЛА НАПР.",
+      "original": "4c6f7720766f6c7461676500",
+      "new": "4d416c412048416e502e0000",
+      "changed": 11
     },
     {
       "offset": 15744,
-      "new": "4f484f426c45484876206e6900000000"
+      "kind": "text",
+      "description": "firmware Upgrade -> ОНОВЛЕННЯ ПЗ",
+      "original": "6669726d77617265205570677261646500000000",
+      "new": "4f484f426c45484876206e690000000000000000",
+      "changed": 16
     },
     {
       "offset": 36788,
-      "new": "6e504f206e506a4354502e"
+      "kind": "text",
+      "description": "As regards -> ПРО ПРИСТР.",
+      "original": "417320726567617264730000",
+      "new": "6e504f206e506a4354502e00",
+      "changed": 11
     },
     {
       "offset": 36800,
-      "new": "6250454865"
+      "kind": "text",
+      "description": "Brand: -> БРЕНД:",
+      "original": "4272616e643a0000",
+      "new": "62504548653a0000",
+      "changed": 5
     },
     {
-      "offset": 36809,
-      "new": "4f6545"
-    },
-    {
-      "offset": 36813,
-      "new": "743a"
+      "offset": 36808,
+      "kind": "text",
+      "description": "Model: -> МОДЕЛЬ:",
+      "original": "4d6f64656c3a0000",
+      "new": "4d4f65456c743a00",
+      "changed": 5
     },
     {
       "offset": 36816,
-      "new": "4245504349763a00"
+      "kind": "text",
+      "description": "Version: -> ВЕРСІЯ:",
+      "original": "56657273696f6e3a00000000",
+      "new": "4245504349763a0000000000",
+      "changed": 8
     },
     {
       "offset": 37420,
-      "new": "626f6545"
-    },
-    {
-      "offset": 37425,
-      "new": "434b6a486f544f20424349000000"
+      "kind": "text",
+      "description": "This will reset all -> БУДЕ СКИНУТО ВСІ",
+      "original": "546869732077696c6c20726573657420616c6c00",
+      "new": "626f654520434b6a486f544f2042434900000000",
+      "changed": 18
     },
     {
       "offset": 37440,
-      "new": "6e4f6e45504565484920694d49486a2e00"
+      "kind": "text",
+      "description": "previous changes. -> ПОПЕРЕДНІ ЗМІНИ.",
+      "original": "70726576696f7573206368616e6765732e000000",
+      "new": "6e4f6e45504565484920694d49486a2e00000000",
+      "changed": 17
+    },
+    {
+      "offset": 43106,
+      "kind": "font_6x12",
+      "description": "ASCII A -> А",
+      "original": "000004040c0a0a1e12330000",
+      "new": "000004040e0a0a1f11110000",
+      "changed": 4
+    },
+    {
+      "offset": 43118,
+      "kind": "font_6x12",
+      "description": "ASCII B -> В",
+      "original": "00000f12120e1212120f0000",
+      "new": "00000f19190f1b11111f0000",
+      "changed": 7
+    },
+    {
+      "offset": 43130,
+      "kind": "font_6x12",
+      "description": "ASCII C -> С",
+      "original": "00001e1101010101110e0000",
+      "new": "00000e1301010101130e0000",
+      "changed": 3
+    },
+    {
+      "offset": 43142,
+      "kind": "font_6x12",
+      "description": "ASCII D -> D",
+      "original": "00000f1212121212120f0000",
+      "new": "00000f1911111111190f0000",
+      "changed": 6
+    },
+    {
+      "offset": 43154,
+      "kind": "font_6x12",
+      "description": "ASCII E -> Е",
+      "original": "00001f120a0e0a02121f0000",
+      "new": "00001f01011f0301011f0000",
+      "changed": 6
+    },
+    {
+      "offset": 43166,
+      "kind": "font_6x12",
+      "description": "ASCII F -> F",
+      "original": "00001f120a0e0a0202070000",
+      "new": "00001f0101011f0101010000",
+      "changed": 7
+    },
+    {
+      "offset": 43178,
+      "kind": "font_6x12",
+      "description": "ASCII G -> G",
+      "original": "00001c1201013911120c0000",
+      "new": "00000e1301011911131e0000",
+      "changed": 5
+    },
+    {
+      "offset": 43190,
+      "kind": "font_6x12",
+      "description": "ASCII H -> Н",
+      "original": "00003312121e121212330000",
+      "new": "00001111111f131111110000",
+      "changed": 8
+    },
+    {
+      "offset": 43202,
+      "kind": "font_6x12",
+      "description": "ASCII I -> І",
+      "original": "00001f0404040404041f0000",
+      "new": "000004040404040404040000",
+      "changed": 2
+    },
+    {
+      "offset": 43214,
+      "kind": "font_6x12",
+      "description": "ASCII J -> J",
+      "original": "00003e080808080808080907",
+      "new": "00001c10101010101b0e0000",
+      "changed": 10
+    },
+    {
+      "offset": 43226,
+      "kind": "font_6x12",
+      "description": "ASCII K -> К",
+      "original": "000037120a060a1212370000",
+      "new": "000019090507070d09190000",
+      "changed": 8
+    },
+    {
+      "offset": 43238,
+      "kind": "font_6x12",
+      "description": "ASCII L -> L",
+      "original": "0000070202020202223f0000",
+      "new": "0000010101010101011f0000",
+      "changed": 8
     },
     {
-      "offset": 43110,
-      "new": "0e"
+      "offset": 43250,
+      "kind": "font_6x12",
+      "description": "ASCII M -> М",
+      "original": "00003b1b1b1b151515350000",
+      "new": "000011131b1b1b1515150000",
+      "changed": 4
     },
     {
-      "offset": 43113,
-      "new": "1f1111"
+      "offset": 43262,
+      "kind": "font_6x12",
+      "description": "ASCII N -> N",
+      "original": "00003b1216161a1a12170000",
+      "new": "000011131315151919110000",
+      "changed": 8
     },
     {
-      "offset": 43121,
-      "new": "19190f1b11111f"
+      "offset": 43274,
+      "kind": "font_6x12",
+      "description": "ASCII O -> О",
+      "original": "00000e1111111111110e0000",
+      "new": "00000e1b111111111b0e0000",
+      "changed": 2
     },
     {
-      "offset": 43132,
-      "new": "0e13"
+      "offset": 43286,
+      "kind": "font_6x12",
+      "description": "ASCII P -> Р",
+      "original": "00000f12120e020202070000",
+      "new": "00001f1111190f0101010000",
+      "changed": 8
     },
     {
-      "offset": 43138,
-      "new": "13"
+      "offset": 43298,
+      "kind": "font_6x12",
+      "description": "ASCII Q -> Q",
+      "original": "00000e1111111117190e1800",
+      "new": "00000e1b111111111b0e0408",
+      "changed": 5
     },
     {
-      "offset": 43145,
-      "new": "191111111119"
+      "offset": 43310,
+      "kind": "font_6x12",
+      "description": "ASCII R -> R",
+      "original": "00000f12120e0a1212370000",
+      "new": "00000f19111b0f0919110000",
+      "changed": 7
     },
     {
-      "offset": 43157,
-      "new": "01011f030101"
+      "offset": 43322,
+      "kind": "font_6x12",
+      "description": "ASCII S -> S",
+      "original": "00001e1101060810110f0000",
+      "new": "00000e11030e1c10110e0000",
+      "changed": 5
     },
     {
-      "offset": 43169,
-      "new": "0101011f010101"
+      "offset": 43334,
+      "kind": "font_6x12",
+      "description": "ASCII T -> Т",
+      "original": "00001f1504040404040e0000",
+      "new": "00001f040404040404040000",
+      "changed": 2
     },
     {
-      "offset": 43180,
-      "new": "0e13"
+      "offset": 43346,
+      "kind": "font_6x12",
+      "description": "ASCII U -> U",
+      "original": "0000331212121212120c0000",
+      "new": "00001111111111111b0e0000",
+      "changed": 8
     },
     {
-      "offset": 43184,
-      "new": "19"
+      "offset": 43358,
+      "kind": "font_6x12",
+      "description": "ASCII V -> V",
+      "original": "00003312120a0a0c04040000",
+      "new": "000011111b0a0a0e04040000",
+      "changed": 4
     },
     {
-      "offset": 43186,
-      "new": "131e"
+      "offset": 43370,
+      "kind": "font_6x12",
+      "description": "ASCII W -> W",
+      "original": "0000151515150e0a0a0a0000",
+      "new": "0000151515150b0a0a0a0000",
+      "changed": 1
     },
     {
-      "offset": 43192,
-      "new": "1111111f13111111"
+      "offset": 43382,
+      "kind": "font_6x12",
+      "description": "ASCII X -> Х",
+      "original": "00001b0a0a04040a0a1b0000",
+      "new": "0000130a0e04040a1b110000",
+      "changed": 4
     },
     {
-      "offset": 43204,
-      "new": "04"
+      "offset": 43394,
+      "kind": "font_6x12",
+      "description": "ASCII Y -> Y",
+      "original": "00001b0a0a0a0404040e0000",
+      "new": "0000111b0a0e040404040000",
+      "changed": 4
     },
     {
-      "offset": 43211,
-      "new": "04"
+      "offset": 43406,
+      "kind": "font_6x12",
+      "description": "ASCII Z -> Z",
+      "original": "00001f0908040402121f0000",
+      "new": "00001f1808040602031f0000",
+      "changed": 3
     },
     {
-      "offset": 43216,
-      "new": "1c10101010101b0e0000"
+      "offset": 43490,
+      "kind": "font_6x12",
+      "description": "ASCII a -> Є",
+      "original": "00000000000c121c123c0000",
+      "new": "00000e1301070701130e0000",
+      "changed": 8
     },
     {
-      "offset": 43228,
-      "new": "19090507070d0919"
+      "offset": 43502,
+      "kind": "font_6x12",
+      "description": "ASCII b -> Б",
+      "original": "00030202020e1212120e0000",
+      "new": "00000f01010f1b11110f0000",
+      "changed": 9
     },
     {
-      "offset": 43240,
-      "new": "010101010101011f"
+      "offset": 43526,
+      "kind": "font_6x12",
+      "description": "ASCII d -> Г",
+      "original": "00181010101c1212123c0000",
+      "new": "00001f010101010101010000",
+      "changed": 9
     },
     {
-      "offset": 43252,
-      "new": "1113"
+      "offset": 43538,
+      "kind": "font_6x12",
+      "description": "ASCII e -> Д",
+      "original": "00000000000c121e021c0000",
+      "new": "00001e1a1a1a1a1a1b1f1111",
+      "changed": 10
     },
     {
-      "offset": 43256,
-      "new": "1b"
+      "offset": 43562,
+      "kind": "font_6x12",
+      "description": "ASCII g -> Ж",
+      "original": "00000000003c120c021c221c",
+      "new": "000015150e0e0e0a15150000",
+      "changed": 10
     },
     {
-      "offset": 43259,
-      "new": "15"
+      "offset": 43586,
+      "kind": "font_6x12",
+      "description": "ASCII i -> З",
+      "original": "0004040000060404040e0000",
+      "new": "00000e1b100c18101b0e0000",
+      "changed": 8
     },
     {
-      "offset": 43264,
-      "new": "1113131515191911"
+      "offset": 43598,
+      "kind": "font_6x12",
+      "description": "ASCII j -> И",
+      "original": "00080800000c080808080807",
+      "new": "000011191915151313130000",
+      "changed": 11
     },
     {
-      "offset": 43277,
-      "new": "1b"
+      "offset": 43610,
+      "kind": "font_6x12",
+      "description": "ASCII k -> Й",
+      "original": "00030202021a0a060a130000",
+      "new": "0a0e0019191d151513131100",
+      "changed": 10
     },
     {
-      "offset": 43282,
-      "new": "1b"
+      "offset": 43622,
+      "kind": "font_6x12",
+      "description": "ASCII l -> Л",
+      "original": "0007040404040404041f0000",
+      "new": "00001e161212121212130000",
+      "changed": 9
     },
     {
-      "offset": 43288,
-      "new": "1f1111190f010101"
+      "offset": 43646,
+      "kind": "font_6x12",
+      "description": "ASCII n -> П",
+      "original": "00000000000f121212370000",
+      "new": "00001f111111111111110000",
+      "changed": 8
     },
     {
-      "offset": 43301,
-      "new": "1b"
+      "offset": 43658,
+      "kind": "font_6x12",
+      "description": "ASCII o -> У",
+      "original": "00000000000c1212120c0000",
+      "new": "0000111b0a0e040404030000",
+      "changed": 8
     },
     {
-      "offset": 43305,
-      "new": "111b"
+      "offset": 43670,
+      "kind": "font_6x12",
+      "description": "ASCII p -> Ц",
+      "original": "00000000000f1212120e0207",
+      "new": "00001919191919191b1f1010",
+      "changed": 10
     },
     {
-      "offset": 43308,
-      "new": "0408"
+      "offset": 43682,
+      "kind": "font_6x12",
+      "description": "ASCII q -> Ч",
+      "original": "00000000001c1212121c1038",
+      "new": "0000111111111f1e10100000",
+      "changed": 10
     },
     {
-      "offset": 43313,
-      "new": "19111b0f091911"
+      "offset": 43694,
+      "kind": "font_6x12",
+      "description": "ASCII r -> Ш",
+      "original": "00000000001b060202070000",
+      "new": "0000151515151515151f0000",
+      "changed": 8
     },
     {
-      "offset": 43324,
-      "new": "0e"
+      "offset": 43718,
+      "kind": "font_6x12",
+      "description": "ASCII t -> Ь",
+      "original": "00000004041e0404041c0000",
+      "new": "00000101010f1b11110f0000",
+      "changed": 8
     },
     {
-      "offset": 43326,
-      "new": "030e1c"
+      "offset": 43730,
+      "kind": "font_6x12",
+      "description": "ASCII u -> Ю",
+      "original": "00000000001b1212123c0000",
+      "new": "00000d1513131313150d0000",
+      "changed": 8
     },
     {
-      "offset": 43331,
-      "new": "0e"
+      "offset": 43742,
+      "kind": "font_6x12",
+      "description": "ASCII v -> Я",
+      "original": "00000000001b0a0a04040000",
+      "new": "00001e13111b1e1213110000",
+      "changed": 7
     },
     {
-      "offset": 43337,
-      "new": "04"
+      "offset": 44378,
+      "kind": "font_8x16",
+      "description": "ASCII A -> А",
+      "original": "0000000808181414243c224242e70000",
+      "new": "000000081c1c1414363e3e6363410000",
+      "changed": 8
     },
     {
-      "offset": 43343,
-      "new": "04"
+      "offset": 44394,
+      "kind": "font_8x16",
+      "description": "ASCII B -> В",
+      "original": "0000001f2222221e22424242221f0000",
+      "new": "0000003f3363613f3f634341633f0000",
+      "changed": 11
     },
     {
-      "offset": 43348,
-      "new": "1111111111111b0e"
+      "offset": 44410,
+      "kind": "font_8x16",
+      "description": "ASCII C -> С",
+      "original": "0000007c4242010101010142221c0000",
+      "new": "0000003c7663030101010343763c0000",
+      "changed": 8
     },
     {
-      "offset": 43360,
-      "new": "11111b"
+      "offset": 44426,
+      "kind": "font_8x16",
+      "description": "ASCII D -> D",
+      "original": "0000001f2242424242424242221f0000",
+      "new": "0000001f3361614141416161331f0000",
+      "changed": 9
     },
     {
-      "offset": 43365,
-      "new": "0e"
+      "offset": 44442,
+      "kind": "font_8x16",
+      "description": "ASCII E -> Е",
+      "original": "0000003f4212121e12120242423f0000",
+      "new": "0000007f0301013f7f010301037f0000",
+      "changed": 11
     },
     {
-      "offset": 43376,
-      "new": "0b"
+      "offset": 44458,
+      "kind": "font_8x16",
+      "description": "ASCII F -> F",
+      "original": "0000003f4212121e1212020202070000",
+      "new": "0000007f030303037f7f030303030000",
+      "changed": 11
     },
     {
-      "offset": 43384,
-      "new": "13"
+      "offset": 44474,
+      "kind": "font_8x16",
+      "description": "ASCII G -> G",
+      "original": "0000003c2222010101712122221c0000",
+      "new": "0000003c7663010171714343663c0000",
+      "changed": 7
     },
     {
-      "offset": 43386,
-      "new": "0e"
+      "offset": 44490,
+      "kind": "font_8x16",
+      "description": "ASCII H -> Н",
+      "original": "000000e7424242427e42424242e70000",
+      "new": "000000414141417f7f41414141410000",
+      "changed": 11
     },
     {
-      "offset": 43390,
-      "new": "1b11"
+      "offset": 44506,
+      "kind": "font_8x16",
+      "description": "ASCII I -> І",
+      "original": "0000003e0808080808080808083e0000",
+      "new": "0000000c0c0c0c0c0c0c0c0c0c0c0000",
+      "changed": 11
     },
     {
-      "offset": 43396,
-      "new": "111b"
+      "offset": 44522,
+      "kind": "font_8x16",
+      "description": "ASCII J -> J",
+      "original": "0000007c10101010101010101010110f",
+      "new": "000000786060606060606063773e0000",
+      "changed": 13
     },
     {
-      "offset": 43399,
-      "new": "0e"
+      "offset": 44538,
+      "kind": "font_8x16",
+      "description": "ASCII K -> К",
+      "original": "0000007722120a0e0a12122222770000",
+      "new": "0000002333131b0f0f1b1b3333630000",
+      "changed": 11
     },
     {
-      "offset": 43403,
-      "new": "04"
+      "offset": 44554,
+      "kind": "font_8x16",
+      "description": "ASCII L -> L",
+      "original": "000000070202020202020202427f0000",
+      "new": "000000030303030303030303037f0000",
+      "changed": 10
     },
     {
-      "offset": 43409,
-      "new": "18"
+      "offset": 44570,
+      "kind": "font_8x16",
+      "description": "ASCII M -> М",
+      "original": "0000007736363636362a2a2a2a6b0000",
+      "new": "000000636363637775555d5d49490000",
+      "changed": 11
     },
     {
-      "offset": 43412,
-      "new": "06"
+      "offset": 44586,
+      "kind": "font_8x16",
+      "description": "ASCII N -> N",
+      "original": "000000e346464a4a5252526262470000",
+      "new": "000000434347454d4959517161610000",
+      "changed": 11
     },
     {
-      "offset": 43414,
-      "new": "03"
+      "offset": 44602,
+      "kind": "font_8x16",
+      "description": "ASCII O -> О",
+      "original": "0000001c2241414141414141221c0000",
+      "new": "0000001c3663414141414163361c0000",
+      "changed": 4
     },
     {
-      "offset": 43492,
-      "new": "0e1301070701130e"
+      "offset": 44618,
+      "kind": "font_8x16",
+      "description": "ASCII P -> Р",
+      "original": "0000003f424242423e02020202070000",
+      "new": "0000003f636143617f1f010303030000",
+      "changed": 10
     },
     {
-      "offset": 43503,
-      "new": "000f01010f1b11110f"
+      "offset": 44634,
+      "kind": "font_8x16",
+      "description": "ASCII Q -> Q",
+      "original": "0000001c224141414141414d321c6000",
+      "new": "00001c3663414141414163361e081830",
+      "changed": 9
     },
     {
-      "offset": 43527,
-      "new": "001f01010101010101"
+      "offset": 44650,
+      "kind": "font_8x16",
+      "description": "ASCII R -> R",
+      "original": "0000003f4242423e1212222242c70000",
+      "new": "0000003f736161613f1f313161610000",
+      "changed": 10
     },
     {
-      "offset": 43540,
-      "new": "1e1a1a1a1a1a1b1f1111"
+      "offset": 44666,
+      "kind": "font_8x16",
+      "description": "ASCII S -> S",
+      "original": "0000007c4242020418204042423e0000",
+      "new": "0000003e6243030e3c604041673e0000",
+      "changed": 9
     },
     {
-      "offset": 43564,
-      "new": "15150e0e0e0a15150000"
+      "offset": 44682,
+      "kind": "font_8x16",
+      "description": "ASCII T -> Т",
+      "original": "0000007f4908080808080808081c0000",
+      "new": "0000007f080808080808080808080000",
+      "changed": 2
     },
     {
-      "offset": 43587,
-      "new": "000e1b100c18101b"
+      "offset": 44698,
+      "kind": "font_8x16",
+      "description": "ASCII U -> U",
+      "original": "000000e74242424242424242423c0000",
+      "new": "000000414141414141414163363e0000",
+      "changed": 11
     },
     {
-      "offset": 43599,
-      "new": "00111919151513131300000a0e0019191d151513"
+      "offset": 44714,
+      "kind": "font_8x16",
+      "description": "ASCII V -> V",
+      "original": "000000e7424222242414141808080000",
+      "new": "00000041636322223614141c1c080000",
+      "changed": 7
     },
     {
-      "offset": 43620,
-      "new": "11"
+      "offset": 44730,
+      "kind": "font_8x16",
+      "description": "ASCII W -> W",
+      "original": "0000006b2a2a2a2a2a36141414140000",
+      "new": "000000494949496b3f36363636360000",
+      "changed": 10
     },
     {
-      "offset": 43623,
-      "new": "001e16121212121213"
+      "offset": 44746,
+      "kind": "font_8x16",
+      "description": "ASCII X -> Х",
+      "original": "000000e7422424181818242442e70000",
+      "new": "000000632236141c081c143622630000",
+      "changed": 11
     },
     {
-      "offset": 43648,
-      "new": "1f11111111111111"
+      "offset": 44762,
+      "kind": "font_8x16",
+      "description": "ASCII Y -> Y",
+      "original": "000000772222141408080808081c0000",
+      "new": "000000636322361c1c08080808080000",
+      "changed": 6
     },
     {
-      "offset": 43660,
-      "new": "111b0a0e04040403"
+      "offset": 44778,
+      "kind": "font_8x16",
+      "description": "ASCII Z -> Z",
+      "original": "0000007e2120101008040442423f0000",
+      "new": "0000007f60301018080c0602037f0000",
+      "changed": 9
     },
     {
-      "offset": 43672,
-      "new": "1919191919191b1f1010"
+      "offset": 44890,
+      "kind": "font_8x16",
+      "description": "ASCII a -> Є",
+      "original": "000000000000001c22302c22326c0000",
+      "new": "0000003c766303031f010343763c0000",
+      "changed": 11
     },
     {
-      "offset": 43684,
-      "new": "111111111f1e10100000"
+      "offset": 44906,
+      "kind": "font_8x16",
+      "description": "ASCII b -> Б",
+      "original": "000000000302021a26424242261a0000",
+      "new": "0000003f0303010f3f636361733f0000",
+      "changed": 10
     },
     {
-      "offset": 43696,
-      "new": "151515151515151f"
+      "offset": 44938,
+      "kind": "font_8x16",
+      "description": "ASCII d -> Г",
+      "original": "000000006040407c4242424262dc0000",
+      "new": "0000007f030303030303030303030000",
+      "changed": 11
     },
     {
-      "offset": 43720,
-      "new": "0101010f1b11110f"
+      "offset": 44954,
+      "kind": "font_8x16",
+      "description": "ASCII e -> Д",
+      "original": "000000000000003c42427e02423c0000",
+      "new": "00003c2c242424242626227f7f414141",
+      "changed": 14
     },
     {
-      "offset": 43732,
-      "new": "0d1513131313150d"
+      "offset": 44986,
+      "kind": "font_8x16",
+      "description": "ASCII g -> Ж",
+      "original": "000000000000007c22221c023c42423c",
+      "new": "000000496b2a2a1c1c3e2a2a6b490000",
+      "changed": 13
     },
     {
-      "offset": 43744,
-      "new": "1e1311"
-    },
-    {
-      "offset": 43748,
-      "new": "1e121311"
-    },
-    {
-      "offset": 44382,
-      "new": "1c1c"
-    },
-    {
-      "offset": 44386,
-      "new": "363e3e636341"
-    },
-    {
-      "offset": 44397,
-      "new": "3f3363613f3f634341633f"
-    },
-    {
-      "offset": 44413,
-      "new": "3c766303"
-    },
-    {
-      "offset": 44420,
-      "new": "0343763c"
-    },
-    {
-      "offset": 44430,
-      "new": "336161414141616133"
-    },
-    {
-      "offset": 44445,
-      "new": "7f0301013f7f010301037f"
-    },
-    {
-      "offset": 44461,
-      "new": "7f030303037f7f03030303"
-    },
-    {
-      "offset": 44478,
-      "new": "7663"
-    },
-    {
-      "offset": 44482,
-      "new": "71"
-    },
-    {
-      "offset": 44484,
-      "new": "4343663c"
-    },
-    {
-      "offset": 44493,
-      "new": "414141417f7f4141414141"
-    },
-    {
-      "offset": 44509,
-      "new": "0c0c0c0c0c0c0c0c0c0c0c"
-    },
-    {
-      "offset": 44525,
-      "new": "786060606060606063773e0000"
-    },
-    {
-      "offset": 44541,
-      "new": "2333131b0f0f1b1b333363"
-    },
-    {
-      "offset": 44557,
-      "new": "03030303030303030303"
-    },
-    {
-      "offset": 44573,
-      "new": "636363637775555d5d4949"
-    },
-    {
-      "offset": 44589,
-      "new": "434347454d495951716161"
-    },
-    {
-      "offset": 44606,
-      "new": "3663"
-    },
-    {
-      "offset": 44613,
-      "new": "6336"
-    },
-    {
-      "offset": 44622,
-      "new": "636143617f1f01030303"
-    },
-    {
-      "offset": 44636,
-      "new": "1c3663"
-    },
-    {
-      "offset": 44644,
-      "new": "63361e081830"
-    },
-    {
-      "offset": 44654,
-      "new": "736161613f1f31316161"
-    },
-    {
-      "offset": 44669,
-      "new": "3e6243030e3c60"
-    },
-    {
-      "offset": 44677,
-      "new": "4167"
-    },
-    {
-      "offset": 44686,
-      "new": "08"
-    },
-    {
-      "offset": 44695,
-      "new": "08"
-    },
-    {
-      "offset": 44701,
-      "new": "414141414141414163363e"
-    },
-    {
-      "offset": 44717,
-      "new": "416363"
-    },
-    {
-      "offset": 44721,
-      "new": "2236"
-    },
-    {
-      "offset": 44725,
-      "new": "1c1c"
-    },
-    {
-      "offset": 44733,
-      "new": "494949496b3f"
-    },
-    {
-      "offset": 44740,
-      "new": "36363636"
-    },
-    {
-      "offset": 44749,
-      "new": "632236141c081c14362263"
-    },
-    {
-      "offset": 44765,
-      "new": "6363"
-    },
-    {
-      "offset": 44768,
-      "new": "361c1c"
-    },
-    {
-      "offset": 44775,
-      "new": "08"
-    },
-    {
-      "offset": 44781,
-      "new": "7f6030"
-    },
-    {
-      "offset": 44785,
-      "new": "18"
-    },
-    {
-      "offset": 44787,
-      "new": "0c0602037f"
-    },
-    {
-      "offset": 44893,
-      "new": "3c766303031f010343763c"
-    },
-    {
-      "offset": 44909,
-      "new": "3f"
-    },
-    {
-      "offset": 44911,
-      "new": "03010f3f636361733f"
-    },
-    {
-      "offset": 44941,
-      "new": "7f03030303030303030303"
-    },
-    {
-      "offset": 44956,
-      "new": "3c2c242424242626227f7f414141"
-    },
-    {
-      "offset": 44989,
-      "new": "496b2a2a1c1c3e2a2a6b490000"
-    },
-    {
-      "offset": 45021,
-      "new": "3e776360383860606377"
-    },
-    {
-      "offset": 45037,
-      "new": "6161715159494d454743430000363c086161717159494d45474343"
-    },
-    {
-      "offset": 45069,
-      "new": "7c6c444444444446464243"
-    },
-    {
-      "offset": 45101,
-      "new": "7f7f414141414141414141"
-    },
-    {
-      "offset": 45117,
-      "new": "63632236141c1808080c07"
-    },
-    {
-      "offset": 45132,
-      "new": "2121212121212121217f7f404040"
-    },
-    {
-      "offset": 45149,
-      "new": "6363636361637f7c6060600000"
-    },
-    {
-      "offset": 45165,
-      "new": "4949494949494949497f7f"
-    },
-    {
-      "offset": 45197,
-      "new": "030303010f3f636361733f"
-    },
-    {
-      "offset": 45213,
-      "new": "396d454547474545452d39"
-    },
-    {
-      "offset": 45229,
-      "new": "7e674343437e7c46464243"
-    },
-    {
-      "offset": 70052,
-      "new": "4548"
+      "offset": 45018,
+      "kind": "font_8x16",
+      "description": "ASCII i -> З",
+      "original": "0000000c0c00000e08080808083e0000",
+      "new": "0000003e7763603838606063773e0000",
+      "changed": 10
+    },
+    {
+      "offset": 45034,
+      "kind": "font_8x16",
+      "description": "ASCII j -> И",
+      "original": "0000003030000038202020202020221e",
+      "new": "0000006161715159494d454743430000",
+      "changed": 13
+    },
+    {
+      "offset": 45050,
+      "kind": "font_8x16",
+      "description": "ASCII k -> Й",
+      "original": "0000000003020272120a0e1222770000",
+      "new": "363c086161717159494d454743430000",
+      "changed": 14
+    },
+    {
+      "offset": 45066,
+      "kind": "font_8x16",
+      "description": "ASCII l -> Л",
+      "original": "000000080e08080808080808083e0000",
+      "new": "0000007c6c4444444444464642430000",
+      "changed": 11
+    },
+    {
+      "offset": 45098,
+      "kind": "font_8x16",
+      "description": "ASCII n -> П",
+      "original": "000000000000003b4642424242e70000",
+      "new": "0000007f7f4141414141414141410000",
+      "changed": 11
+    },
+    {
+      "offset": 45114,
+      "kind": "font_8x16",
+      "description": "ASCII o -> У",
+      "original": "000000000000003c42424242423c0000",
+      "new": "00000063632236141c1808080c070000",
+      "changed": 11
+    },
+    {
+      "offset": 45130,
+      "kind": "font_8x16",
+      "description": "ASCII p -> Ц",
+      "original": "000000000000001b26424242261a0207",
+      "new": "00002121212121212121217f7f404040",
+      "changed": 14
+    },
+    {
+      "offset": 45146,
+      "kind": "font_8x16",
+      "description": "ASCII q -> Ч",
+      "original": "000000000000005864424242645840e0",
+      "new": "0000006363636361637f7c6060600000",
+      "changed": 13
+    },
+    {
+      "offset": 45162,
+      "kind": "font_8x16",
+      "description": "ASCII r -> Ш",
+      "original": "00000000000000774c040404041f0000",
+      "new": "0000004949494949494949497f7f0000",
+      "changed": 11
+    },
+    {
+      "offset": 45194,
+      "kind": "font_8x16",
+      "description": "ASCII t -> Ь",
+      "original": "000000000008083e0808080848300000",
+      "new": "000000030303010f3f636361733f0000",
+      "changed": 11
+    },
+    {
+      "offset": 45210,
+      "kind": "font_8x16",
+      "description": "ASCII u -> Ю",
+      "original": "00000000000000634242424262dc0000",
+      "new": "000000396d454547474545452d390000",
+      "changed": 11
+    },
+    {
+      "offset": 45226,
+      "kind": "font_8x16",
+      "description": "ASCII v -> Я",
+      "original": "00000000000000772222141408080000",
+      "new": "0000007e674343437e7c464642430000",
+      "changed": 11
+    },
+    {
+      "offset": 70051,
+      "kind": "text",
+      "description": "Menu -> МЕНЮ",
+      "original": "4d656e7500000000000000000000000000000000",
+      "new": "4d45487500000000000000000000000000000000",
+      "changed": 2
     },
     {
       "offset": 70091,
-      "new": "5045676a4d"
-    },
-    {
-      "offset": 70097,
-      "new": "43486f"
+      "kind": "text",
+      "description": "Sleep set -> РЕЖИМ СНУ",
+      "original": "536c656570207365740000000000000000000000",
+      "new": "5045676a4d2043486f0000000000000000000000",
+      "changed": 8
     },
     {
       "offset": 70131,
-      "new": "6e41766c74486a4b0000"
+      "kind": "text",
+      "description": "Handle set -> ПАЯЛЬНИК",
+      "original": "48616e646c652073657400000000000000000000",
+      "new": "6e41766c74486a4b000000000000000000000000",
+      "changed": 10
     },
     {
       "offset": 70171,
-      "new": "436a4354454d41000000"
+      "kind": "text",
+      "description": "System set -> СИСТЕМА",
+      "original": "53797374656d2073657400000000000000000000",
+      "new": "436a4354454d4100000000000000000000000000",
+      "changed": 10
     },
     {
       "offset": 70211,
-      "new": "5045676a4d"
-    },
-    {
-      "offset": 70217,
-      "new": "43486f"
+      "kind": "text",
+      "description": "Sleep set -> РЕЖИМ СНУ",
+      "original": "536c656570207365740000000000000000000000",
+      "new": "5045676a4d2043486f0000000000000000000000",
+      "changed": 8
     },
     {
       "offset": 70251,
-      "new": "71414320654f2043486f"
+      "kind": "text",
+      "description": "Sleep time -> ЧАС ДО СНУ",
+      "original": "536c6565702074696d6500000000000000000000",
+      "new": "71414320654f2043486f00000000000000000000",
+      "changed": 10
     },
     {
       "offset": 70291,
-      "new": "714143204f71494b6f422e00"
+      "kind": "text",
+      "description": "Standby time -> ЧАС ОЧІКУВ.",
+      "original": "5374616e6462792074696d650000000000000000",
+      "new": "714143204f71494b6f422e000000000000000000",
+      "changed": 12
     },
     {
       "offset": 70331,
-      "new": "54454d6e2e"
-    },
-    {
-      "offset": 70337,
-      "new": "43486f00"
+      "kind": "text",
+      "description": "Sleep TEMP -> ТЕМП. СНУ",
+      "original": "536c6565702054454d5000000000000000000000",
+      "new": "54454d6e2e2043486f0000000000000000000000",
+      "changed": 9
     },
     {
       "offset": 70371,
-      "new": "6e41766c74486a4b0000"
+      "kind": "text",
+      "description": "Handle set -> ПАЯЛЬНИК",
+      "original": "48616e646c652073657400000000000000000000",
+      "new": "6e41766c74486a4b000000000000000000000000",
+      "changed": 10
     },
     {
       "offset": 70411,
-      "new": "6e50454345546a20542e00"
+      "kind": "text",
+      "description": "Preset TEMP -> ПРЕСЕТИ Т.",
+      "original": "5072657365742054454d50000000000000000000",
+      "new": "6e50454345546a20542e00000000000000000000",
+      "changed": 11
     },
     {
       "offset": 70451,
-      "new": "48416e506f6441"
+      "kind": "text",
+      "description": "Voltage -> НАПРУГА",
+      "original": "566f6c7461676500000000000000000000000000",
+      "new": "48416e506f644100000000000000000000000000",
+      "changed": 7
     },
     {
       "offset": 70491,
-      "new": "6e4f546f67482e"
+      "kind": "text",
+      "description": "Power -> ПОТУЖН.",
+      "original": "506f776572000000000000000000000000000000",
+      "new": "6e4f546f67482e00000000000000000000000000",
+      "changed": 7
     },
     {
       "offset": 70531,
-      "new": "4b504f4b"
+      "kind": "text",
+      "description": "Step -> КРОК",
+      "original": "5374657000000000000000000000000000000000",
+      "new": "4b504f4b00000000000000000000000000000000",
+      "changed": 4
     },
     {
       "offset": 70571,
-      "new": "4b416c4962506f424148487620542e00"
+      "kind": "text",
+      "description": "TEMP Calibration -> КАЛІБРУВАННЯ Т.",
+      "original": "54454d502043616c6962726174696f6e00000000",
+      "new": "4b416c4962506f424148487620542e0000000000",
+      "changed": 16
     },
     {
       "offset": 70613,
-      "new": "436a4354454d41000000"
+      "kind": "text",
+      "description": "System set -> СИСТЕМА",
+      "original": "53797374656d20736574000000000000000000000000",
+      "new": "436a4354454d41000000000000000000000000000000",
+      "changed": 10
     },
     {
       "offset": 70657,
-      "new": "4d4f424100000000"
+      "kind": "text",
+      "description": "Language -> МОВА",
+      "original": "4c616e67756167650000000000000000000000000000",
+      "new": "4d4f4241000000000000000000000000000000000000",
+      "changed": 8
     },
     {
       "offset": 70701,
-      "new": "4f504961485441704976"
+      "kind": "text",
+      "description": "Hand mode -> ОРІЄНТАЦІЯ",
+      "original": "48616e64206d6f646500000000000000000000000000",
+      "new": "4f504961485441704976000000000000000000000000",
+      "changed": 10
     },
     {
       "offset": 70745,
-      "new": "4f656a486a704920542e00"
+      "kind": "text",
+      "description": "Unit switch -> ОДИНИЦІ Т.",
+      "original": "556e6974207377697463680000000000000000000000",
+      "new": "4f656a486a704920542e000000000000000000000000",
+      "changed": 11
     },
     {
       "offset": 70789,
-      "new": "69426f4b0000"
+      "kind": "text",
+      "description": "Volume -> ЗВУК",
+      "original": "566f6c756d6500000000000000000000000000000000",
+      "new": "69426f4b000000000000000000000000000000000000",
+      "changed": 6
     },
     {
       "offset": 70833,
-      "new": "76434b50414249435474"
+      "kind": "text",
+      "description": "Brightness -> ЯСКРАВІСТЬ",
+      "original": "4272696768746e657373000000000000000000000000",
+      "new": "76434b50414249435474000000000000000000000000",
+      "changed": 10
     },
     {
       "offset": 70877,
-      "new": "6e504f4b506f544b41"
+      "kind": "text",
+      "description": "Roll set -> ПРОКРУТКА",
+      "original": "526f6c6c207365740000000000000000000000000000",
+      "new": "6e504f4b506f544b4100000000000000000000000000",
+      "changed": 9
     },
     {
       "offset": 70921,
-      "new": "4f484f426c45484876206e69000000"
+      "kind": "text",
+      "description": "Firmware update -> ОНОВЛЕННЯ ПЗ",
+      "original": "4669726d776172652075706461746500000000000000",
+      "new": "4f484f426c45484876206e6900000000000000000000",
+      "changed": 15
     },
     {
       "offset": 70965,
-      "new": "6e504f206e506a435450496b"
+      "kind": "text",
+      "description": "About -> ПРО ПРИСТРІЙ",
+      "original": "41626f75740000000000000000000000000000000000",
+      "new": "6e504f206e506a435450496b00000000000000000000",
+      "changed": 12
     },
     {
       "offset": 71009,
-      "new": "434b6a652e2048416c4172542e0000000000"
+      "kind": "text",
+      "description": "Factory data reset -> СКИД. НАЛАШТ.",
+      "original": "466163746f7279206461746120726573657400000000",
+      "new": "434b6a652e2048416c4172542e000000000000000000",
+      "changed": 18
     },
     {
       "offset": 71053,
-      "new": "6e4965434249544b41000000000000"
+      "kind": "text",
+      "description": "Light intensity -> ПІДСВІТКА",
+      "original": "4c6967687420696e74656e7369747900000000000000",
+      "new": "6e4965434249544b4100000000000000000000000000",
+      "changed": 15
     },
     {
       "offset": 71095,
-      "new": "6f4b502e000000"
+      "kind": "text",
+      "description": "English -> УКР.",
+      "original": "456e676c69736800000000000000000000000000",
+      "new": "6f4b502e00000000000000000000000000000000",
+      "changed": 7
     },
     {
       "offset": 71135,
-      "new": "6c49424f"
+      "kind": "text",
+      "description": "Left -> ЛІВО",
+      "original": "4c65667400000000000000000000000000000000",
+      "new": "6c49424f00000000000000000000000000000000",
+      "changed": 4
     },
     {
       "offset": 71175,
-      "new": "6e5041424f"
+      "kind": "text",
+      "description": "Right -> ПРАВО",
+      "original": "5269676874000000000000000000000000000000",
+      "new": "6e5041424f000000000000000000000000000000",
+      "changed": 5
     },
     {
       "offset": 71205,
-      "new": "58422e"
+      "kind": "text",
+      "description": "Min -> ХВ.",
+      "original": "4d696e00000000000000",
+      "new": "58422e00000000000000",
+      "changed": 3
     },
     {
       "offset": 71215,
-      "new": "6f42"
+      "kind": "text",
+      "description": "ON  -> УВ ",
+      "original": "4f4e2000000000000000",
+      "new": "6f422000000000000000",
+      "changed": 2
     },
     {
       "offset": 71225,
-      "new": "426a4d"
+      "kind": "text",
+      "description": "OFF -> ВИМ",
+      "original": "4f464600000000000000",
+      "new": "426a4d00000000000000",
+      "changed": 3
     },
     {
       "offset": 71255,
-      "new": "6f42"
+      "kind": "text",
+      "description": "ON -> УВ",
+      "original": "4f4e000000000000000000000000000000000000",
+      "new": "6f42000000000000000000000000000000000000",
+      "changed": 2
     },
     {
       "offset": 71295,
-      "new": "426a4d"
+      "kind": "text",
+      "description": "OFF -> ВИМ",
+      "original": "4f46460000000000000000000000000000000000",
+      "new": "426a4d0000000000000000000000000000000000",
+      "changed": 3
     },
     {
       "offset": 71455,
-      "new": "48"
-    },
-    {
-      "offset": 71457,
-      "new": "694165"
+      "kind": "text",
+      "description": "BACK -> НАЗАД",
+      "original": "4241434b00000000000000000000000000000000",
+      "new": "4841694165000000000000000000000000000000",
+      "changed": 4
     },
     {
       "offset": 71516,
-      "new": "4845"
+      "kind": "text",
+      "description": "Do not touch the tip of the soldering iron. Press the OK KEY to start -> НЕ ТОРКАЙТЕСЬ ЖАЛА  ПАЯЛЬНИКА!          НАТИСНІТЬ OK ДЛЯ    ПОЧАТКУ",
+      "original": "446f206e6f7420746f7563682074686520746970206f662074686520736f6c646572696e672069726f6e2e20507265737320746865204f4b204b455920746f207374617274000000",
+      "new": "484520544f504b416b544543742067416c4120206e41766c74486a4b4121202020202020202020204841546a4348495474204f4b20656c76202020206e4f7141544b6f0000000000",
+      "changed": 64
+    }
+  ],
+  "translations": [
+    {
+      "offset": "0x2528",
+      "english": "Set TEMP:",
+      "ukrainian": "ЗАД. Т:",
+      "encoded": "iAe. T:",
+      "old_offset": "0x264c",
+      "length": 12
     },
     {
-      "offset": 71519,
-      "new": "544f504b416b544543742067416c4120206e41766c"
+      "offset": "0x29ac",
+      "english": "Adaptive power",
+      "ukrainian": "АВТОПОТУЖН.",
+      "encoded": "ABTOnOTogH.",
+      "old_offset": "0x2ad0",
+      "length": 16
     },
     {
-      "offset": 71541,
-      "new": "486a4b412120202020202020"
+      "offset": "0x2ca4",
+      "english": "Short circuit",
+      "ukrainian": "КОРОТКЕ ЗАМ.",
+      "encoded": "KOPOTKE iAM.",
+      "old_offset": "0x2dc8",
+      "length": 16
     },
     {
-      "offset": 71554,
-      "new": "20204841546a4348495474"
+      "offset": "0x2cb4",
+      "english": "Low voltage",
+      "ukrainian": "МАЛА НАПР.",
+      "encoded": "MAlA HAnP.",
+      "old_offset": "0x2dd8",
+      "length": 12
     },
     {
-      "offset": 71566,
-      "new": "4f4b20656c76"
+      "offset": "0x3d80",
+      "english": "firmware Upgrade",
+      "ukrainian": "ОНОВЛЕННЯ ПЗ",
+      "encoded": "OHOBlEHHv ni",
+      "old_offset": "0x3ea4",
+      "length": 20
     },
     {
-      "offset": 71573,
-      "new": "2020206e4f7141544b6f0000"
+      "offset": "0x8fb4",
+      "english": "As regards",
+      "ukrainian": "ПРО ПРИСТР.",
+      "encoded": "nPO nPjCTP.",
+      "old_offset": "0x915c",
+      "length": 12
+    },
+    {
+      "offset": "0x8fc0",
+      "english": "Brand:",
+      "ukrainian": "БРЕНД:",
+      "encoded": "bPEHe:",
+      "old_offset": "0x9168",
+      "length": 8
+    },
+    {
+      "offset": "0x8fc8",
+      "english": "Model:",
+      "ukrainian": "МОДЕЛЬ:",
+      "encoded": "MOeElt:",
+      "old_offset": "0x9170",
+      "length": 8
+    },
+    {
+      "offset": "0x8fd0",
+      "english": "Version:",
+      "ukrainian": "ВЕРСІЯ:",
+      "encoded": "BEPCIv:",
+      "old_offset": "0x9178",
+      "length": 12
+    },
+    {
+      "offset": "0x922c",
+      "english": "This will reset all",
+      "ukrainian": "БУДЕ СКИНУТО ВСІ",
+      "encoded": "boeE CKjHoTO BCI",
+      "old_offset": "0x93d4",
+      "length": 20
+    },
+    {
+      "offset": "0x9240",
+      "english": "previous changes.",
+      "ukrainian": "ПОПЕРЕДНІ ЗМІНИ.",
+      "encoded": "nOnEPEeHI iMIHj.",
+      "old_offset": "0x93e8",
+      "length": 20
+    },
+    {
+      "offset": "0x111a3",
+      "english": "Menu",
+      "ukrainian": "МЕНЮ",
+      "encoded": "MEHu",
+      "old_offset": "0x111b3",
+      "length": 20
+    },
+    {
+      "offset": "0x111cb",
+      "english": "Sleep set",
+      "ukrainian": "РЕЖИМ СНУ",
+      "encoded": "PEgjM CHo",
+      "old_offset": "0x111db",
+      "length": 20
+    },
+    {
+      "offset": "0x111f3",
+      "english": "Handle set",
+      "ukrainian": "ПАЯЛЬНИК",
+      "encoded": "nAvltHjK",
+      "old_offset": "0x11203",
+      "length": 20
+    },
+    {
+      "offset": "0x1121b",
+      "english": "System set",
+      "ukrainian": "СИСТЕМА",
+      "encoded": "CjCTEMA",
+      "old_offset": "0x1122b",
+      "length": 20
+    },
+    {
+      "offset": "0x11243",
+      "english": "Sleep set",
+      "ukrainian": "РЕЖИМ СНУ",
+      "encoded": "PEgjM CHo",
+      "old_offset": "0x11253",
+      "length": 20
+    },
+    {
+      "offset": "0x1126b",
+      "english": "Sleep time",
+      "ukrainian": "ЧАС ДО СНУ",
+      "encoded": "qAC eO CHo",
+      "old_offset": "0x1127b",
+      "length": 20
+    },
+    {
+      "offset": "0x11293",
+      "english": "Standby time",
+      "ukrainian": "ЧАС ОЧІКУВ.",
+      "encoded": "qAC OqIKoB.",
+      "old_offset": "0x112a3",
+      "length": 20
+    },
+    {
+      "offset": "0x112bb",
+      "english": "Sleep TEMP",
+      "ukrainian": "ТЕМП. СНУ",
+      "encoded": "TEMn. CHo",
+      "old_offset": "0x112cb",
+      "length": 20
+    },
+    {
+      "offset": "0x112e3",
+      "english": "Handle set",
+      "ukrainian": "ПАЯЛЬНИК",
+      "encoded": "nAvltHjK",
+      "old_offset": "0x112f3",
+      "length": 20
+    },
+    {
+      "offset": "0x1130b",
+      "english": "Preset TEMP",
+      "ukrainian": "ПРЕСЕТИ Т.",
+      "encoded": "nPECETj T.",
+      "old_offset": "0x1131b",
+      "length": 20
+    },
+    {
+      "offset": "0x11333",
+      "english": "Voltage",
+      "ukrainian": "НАПРУГА",
+      "encoded": "HAnPodA",
+      "old_offset": "0x11343",
+      "length": 20
+    },
+    {
+      "offset": "0x1135b",
+      "english": "Power",
+      "ukrainian": "ПОТУЖН.",
+      "encoded": "nOTogH.",
+      "old_offset": "0x1136b",
+      "length": 20
+    },
+    {
+      "offset": "0x11383",
+      "english": "Step",
+      "ukrainian": "КРОК",
+      "encoded": "KPOK",
+      "old_offset": "0x11393",
+      "length": 20
+    },
+    {
+      "offset": "0x113ab",
+      "english": "TEMP Calibration",
+      "ukrainian": "КАЛІБРУВАННЯ Т.",
+      "encoded": "KAlIbPoBAHHv T.",
+      "old_offset": "0x113bb",
+      "length": 20
+    },
+    {
+      "offset": "0x113d5",
+      "english": "System set",
+      "ukrainian": "СИСТЕМА",
+      "encoded": "CjCTEMA",
+      "old_offset": "0x113e5",
+      "length": 22
+    },
+    {
+      "offset": "0x11401",
+      "english": "Language",
+      "ukrainian": "МОВА",
+      "encoded": "MOBA",
+      "old_offset": "0x11411",
+      "length": 22
+    },
+    {
+      "offset": "0x1142d",
+      "english": "Hand mode",
+      "ukrainian": "ОРІЄНТАЦІЯ",
+      "encoded": "OPIaHTApIv",
+      "old_offset": "0x1143d",
+      "length": 22
+    },
+    {
+      "offset": "0x11459",
+      "english": "Unit switch",
+      "ukrainian": "ОДИНИЦІ Т.",
+      "encoded": "OejHjpI T.",
+      "old_offset": "0x11469",
+      "length": 22
+    },
+    {
+      "offset": "0x11485",
+      "english": "Volume",
+      "ukrainian": "ЗВУК",
+      "encoded": "iBoK",
+      "old_offset": "0x11495",
+      "length": 22
+    },
+    {
+      "offset": "0x114b1",
+      "english": "Brightness",
+      "ukrainian": "ЯСКРАВІСТЬ",
+      "encoded": "vCKPABICTt",
+      "old_offset": "0x114c1",
+      "length": 22
+    },
+    {
+      "offset": "0x114dd",
+      "english": "Roll set",
+      "ukrainian": "ПРОКРУТКА",
+      "encoded": "nPOKPoTKA",
+      "old_offset": "0x114ed",
+      "length": 22
+    },
+    {
+      "offset": "0x11509",
+      "english": "Firmware update",
+      "ukrainian": "ОНОВЛЕННЯ ПЗ",
+      "encoded": "OHOBlEHHv ni",
+      "old_offset": "0x11519",
+      "length": 22
+    },
+    {
+      "offset": "0x11535",
+      "english": "About",
+      "ukrainian": "ПРО ПРИСТРІЙ",
+      "encoded": "nPO nPjCTPIk",
+      "old_offset": "0x11545",
+      "length": 22
+    },
+    {
+      "offset": "0x11561",
+      "english": "Factory data reset",
+      "ukrainian": "СКИД. НАЛАШТ.",
+      "encoded": "CKje. HAlArT.",
+      "old_offset": "0x11571",
+      "length": 22
+    },
+    {
+      "offset": "0x1158d",
+      "english": "Light intensity",
+      "ukrainian": "ПІДСВІТКА",
+      "encoded": "nIeCBITKA",
+      "old_offset": "0x1159d",
+      "length": 22
+    },
+    {
+      "offset": "0x115b7",
+      "english": "English",
+      "ukrainian": "УКР.",
+      "encoded": "oKP.",
+      "old_offset": "0x115c7",
+      "length": 20
+    },
+    {
+      "offset": "0x115df",
+      "english": "Left",
+      "ukrainian": "ЛІВО",
+      "encoded": "lIBO",
+      "old_offset": "0x115ef",
+      "length": 20
+    },
+    {
+      "offset": "0x11607",
+      "english": "Right",
+      "ukrainian": "ПРАВО",
+      "encoded": "nPABO",
+      "old_offset": "0x11617",
+      "length": 20
+    },
+    {
+      "offset": "0x11625",
+      "english": "Min",
+      "ukrainian": "ХВ.",
+      "encoded": "XB.",
+      "old_offset": "0x11635",
+      "length": 10
+    },
+    {
+      "offset": "0x1162f",
+      "english": "ON ",
+      "ukrainian": "УВ ",
+      "encoded": "oB ",
+      "old_offset": "0x1163f",
+      "length": 10
+    },
+    {
+      "offset": "0x11639",
+      "english": "OFF",
+      "ukrainian": "ВИМ",
+      "encoded": "BjM",
+      "old_offset": "0x11649",
+      "length": 10
+    },
+    {
+      "offset": "0x11657",
+      "english": "ON",
+      "ukrainian": "УВ",
+      "encoded": "oB",
+      "old_offset": "0x11667",
+      "length": 20
+    },
+    {
+      "offset": "0x1167f",
+      "english": "OFF",
+      "ukrainian": "ВИМ",
+      "encoded": "BjM",
+      "old_offset": "0x1168f",
+      "length": 20
+    },
+    {
+      "offset": "0x1171f",
+      "english": "BACK",
+      "ukrainian": "НАЗАД",
+      "encoded": "HAiAe",
+      "old_offset": "0x1172f",
+      "length": 20
+    },
+    {
+      "offset": "0x1175c",
+      "english": "Do not touch the tip of the soldering iron. Press the OK KEY to start",
+      "ukrainian": "НЕ ТОРКАЙТЕСЬ ЖАЛА  ПАЯЛЬНИКА!          НАТИСНІТЬ OK ДЛЯ    ПОЧАТКУ",
+      "encoded": "HE TOPKAkTECt gAlA  nAvltHjKA!          HATjCHITt OK elv    nOqATKo",
+      "old_offset": "0x1176c",
+      "length": 72
     }
   ],
   "limitations": [
-    "Stock bootloader checksum mechanism not independently verified.",
-    "ASCII letter slots repurposed; untranslated Latin text may be affected.",
-    "Hardware results apply to the tested device; other revisions and long-term reliability remain unverified."
+    "The stock bootloader checksum mechanism is not independently verified.",
+    "Existing ASCII lower-case slots are repurposed; remaining untranslated Latin text can be affected.",
+    "Static matching and pointer evidence do not constitute proof of executable-code isolation or hardware safety."
   ]
 }
