@@ -12,6 +12,8 @@
 - Патч перевіряє SHA-256 точного заводського образу та результату; розмір 71 724 байти, змінено 1 202 байти.
 
 ## Як отримати
+
+У `main` доступний патч. Готовий ZIP задокументовано окремо в [гілці `full-firmware`](https://github.com/KADIM-1488-AB3/FNIRSI-HS-02A-Ukrainian-Firmware/tree/full-firmware).
 Завантажте відповідний оригінальний BIN від виробника. Виконайте з кореня репозиторію:
 
 ```sh
@@ -21,7 +23,7 @@ python3 beta-1.1/apply_patch.py APP_HS_02A_V2.1.1_260112.bin APP_HS_02A_V2.1.1_2
 Потрібен Python 3, без сторонніх бібліотек. Див. [README](README.md), [маніфест](beta-1.1/manifest.json) і [протокол 9/9 PASS](beta-1.1/TEST_REPORT.md).
 
 ## Відомі обмеження
-Перевірено один фізичний пристрій за звітом автора. Довготривала експлуатація, інші апаратні ревізії та внутрішня контрольна сума Bootloader незалежно не верифіковані. Використано ASCII-слоти, а не повний Unicode; неперекладені латинські рядки можуть відображатися інакше. Це не офіційна прошивка FNIRSI. Збережіть заводський образ, не обходьте перевірки завантажувача, використовуйте інструкції виробника та не залишайте нагрітий паяльник без нагляду. Повні бінарні образи не розповсюджуються через непідтверджені права.
+Перевірено один фізичний пристрій за звітом автора. Довготривала експлуатація, інші апаратні ревізії та внутрішня контрольна сума Bootloader незалежно не верифіковані. Використано ASCII-слоти, а не повний Unicode; неперекладені латинські рядки можуть відображатися інакше. Це не офіційна прошивка FNIRSI. Збережіть заводський образ, не обходьте перевірки завантажувача, використовуйте інструкції виробника та не залишайте нагрітий паяльник без нагляду. Гілка `main` містить лише патч і документацію, без готового BIN.
 
 ## English summary
 Ukrainian localization for FNIRSI HS-02A, based on stock V2.1.1_260112. New Arimo Regular raster font and 46 localized text resources. All nine reported hardware regression checks passed, including motion-based wake-up, temperature stability and tested safety functions. BUG-001 no longer reproduces on this build; its exact root cause remains unknown. Patch-only beta; other hardware revisions and long-term reliability are not validated.
