@@ -1,0 +1,721 @@
+{
+  "original": "APP_HS_02A_V2.2.4_261105.bin",
+  "output": "APP_HS_02A_V2.2.4_261105_UKR_EXPERIMENTAL.bin",
+  "size": 71740,
+  "sha256_original": "11a72d1e713e1e54ba4dc0ad1e3e4755d929a14a029183a63a3682ba0fd656aa",
+  "sha256_ukr": "d48127be4a69228304a0ec52479264364d8e93db6ecfbd5ef6ddb79238ed9f29",
+  "changed_bytes": 816,
+  "string_count": 46,
+  "glyph_count_each_font": 17,
+  "glyph_mapping": {
+    "А": "A",
+    "В": "B",
+    "Е": "E",
+    "І": "I",
+    "К": "K",
+    "М": "M",
+    "Н": "H",
+    "О": "O",
+    "Р": "P",
+    "С": "C",
+    "Т": "T",
+    "Х": "X",
+    "Є": "a",
+    "Б": "b",
+    "Г": "d",
+    "Д": "e",
+    "Ж": "g",
+    "З": "i",
+    "И": "j",
+    "Й": "k",
+    "Л": "l",
+    "П": "n",
+    "У": "o",
+    "Ц": "p",
+    "Ч": "q",
+    "Ш": "r",
+    "Ь": "t",
+    "Ю": "u",
+    "Я": "v"
+  },
+  "ranges": [
+    {
+      "offset": "0xa9f2",
+      "length": 12,
+      "description": "font 6x12 Є"
+    },
+    {
+      "offset": "0xa9fe",
+      "length": 12,
+      "description": "font 6x12 Б"
+    },
+    {
+      "offset": "0xaa16",
+      "length": 12,
+      "description": "font 6x12 Г"
+    },
+    {
+      "offset": "0xaa22",
+      "length": 12,
+      "description": "font 6x12 Д"
+    },
+    {
+      "offset": "0xaa3a",
+      "length": 12,
+      "description": "font 6x12 Ж"
+    },
+    {
+      "offset": "0xaa52",
+      "length": 12,
+      "description": "font 6x12 З"
+    },
+    {
+      "offset": "0xaa5e",
+      "length": 12,
+      "description": "font 6x12 И"
+    },
+    {
+      "offset": "0xaa6a",
+      "length": 12,
+      "description": "font 6x12 Й"
+    },
+    {
+      "offset": "0xaa76",
+      "length": 12,
+      "description": "font 6x12 Л"
+    },
+    {
+      "offset": "0xaa8e",
+      "length": 12,
+      "description": "font 6x12 П"
+    },
+    {
+      "offset": "0xaa9a",
+      "length": 12,
+      "description": "font 6x12 У"
+    },
+    {
+      "offset": "0xaaa6",
+      "length": 12,
+      "description": "font 6x12 Ц"
+    },
+    {
+      "offset": "0xaab2",
+      "length": 12,
+      "description": "font 6x12 Ч"
+    },
+    {
+      "offset": "0xaabe",
+      "length": 12,
+      "description": "font 6x12 Ш"
+    },
+    {
+      "offset": "0xaad6",
+      "length": 12,
+      "description": "font 6x12 Ь"
+    },
+    {
+      "offset": "0xaae2",
+      "length": 12,
+      "description": "font 6x12 Ю"
+    },
+    {
+      "offset": "0xaaee",
+      "length": 12,
+      "description": "font 6x12 Я"
+    },
+    {
+      "offset": "0xaf6a",
+      "length": 16,
+      "description": "font 8x16 Є"
+    },
+    {
+      "offset": "0xaf7a",
+      "length": 16,
+      "description": "font 8x16 Б"
+    },
+    {
+      "offset": "0xaf9a",
+      "length": 16,
+      "description": "font 8x16 Г"
+    },
+    {
+      "offset": "0xafaa",
+      "length": 16,
+      "description": "font 8x16 Д"
+    },
+    {
+      "offset": "0xafca",
+      "length": 16,
+      "description": "font 8x16 Ж"
+    },
+    {
+      "offset": "0xafea",
+      "length": 16,
+      "description": "font 8x16 З"
+    },
+    {
+      "offset": "0xaffa",
+      "length": 16,
+      "description": "font 8x16 И"
+    },
+    {
+      "offset": "0xb00a",
+      "length": 16,
+      "description": "font 8x16 Й"
+    },
+    {
+      "offset": "0xb01a",
+      "length": 16,
+      "description": "font 8x16 Л"
+    },
+    {
+      "offset": "0xb03a",
+      "length": 16,
+      "description": "font 8x16 П"
+    },
+    {
+      "offset": "0xb04a",
+      "length": 16,
+      "description": "font 8x16 У"
+    },
+    {
+      "offset": "0xb05a",
+      "length": 16,
+      "description": "font 8x16 Ц"
+    },
+    {
+      "offset": "0xb06a",
+      "length": 16,
+      "description": "font 8x16 Ч"
+    },
+    {
+      "offset": "0xb07a",
+      "length": 16,
+      "description": "font 8x16 Ш"
+    },
+    {
+      "offset": "0xb09a",
+      "length": 16,
+      "description": "font 8x16 Ь"
+    },
+    {
+      "offset": "0xb0aa",
+      "length": 16,
+      "description": "font 8x16 Ю"
+    },
+    {
+      "offset": "0xb0ba",
+      "length": 16,
+      "description": "font 8x16 Я"
+    },
+    {
+      "offset": "0x264c",
+      "length": 12,
+      "description": "text Set TEMP:"
+    },
+    {
+      "offset": "0x2ad0",
+      "length": 16,
+      "description": "text Adaptive power"
+    },
+    {
+      "offset": "0x2dc8",
+      "length": 16,
+      "description": "text Short circuit"
+    },
+    {
+      "offset": "0x2dd8",
+      "length": 12,
+      "description": "text Low voltage"
+    },
+    {
+      "offset": "0x3ea4",
+      "length": 20,
+      "description": "text firmware Upgrade"
+    },
+    {
+      "offset": "0x915c",
+      "length": 12,
+      "description": "text As regards"
+    },
+    {
+      "offset": "0x9168",
+      "length": 8,
+      "description": "text Brand:"
+    },
+    {
+      "offset": "0x9170",
+      "length": 8,
+      "description": "text Model:"
+    },
+    {
+      "offset": "0x9178",
+      "length": 12,
+      "description": "text Version:"
+    },
+    {
+      "offset": "0x93d4",
+      "length": 20,
+      "description": "text This will reset all"
+    },
+    {
+      "offset": "0x93e8",
+      "length": 20,
+      "description": "text previous changes."
+    },
+    {
+      "offset": "0x111b3",
+      "length": 20,
+      "description": "text Menu"
+    },
+    {
+      "offset": "0x111db",
+      "length": 20,
+      "description": "text Sleep set"
+    },
+    {
+      "offset": "0x11203",
+      "length": 20,
+      "description": "text Handle set"
+    },
+    {
+      "offset": "0x1122b",
+      "length": 20,
+      "description": "text System set"
+    },
+    {
+      "offset": "0x11253",
+      "length": 20,
+      "description": "text Sleep set"
+    },
+    {
+      "offset": "0x1127b",
+      "length": 20,
+      "description": "text Sleep time"
+    },
+    {
+      "offset": "0x112a3",
+      "length": 20,
+      "description": "text Standby time"
+    },
+    {
+      "offset": "0x112cb",
+      "length": 20,
+      "description": "text Sleep TEMP"
+    },
+    {
+      "offset": "0x112f3",
+      "length": 20,
+      "description": "text Handle set"
+    },
+    {
+      "offset": "0x1131b",
+      "length": 20,
+      "description": "text Preset TEMP"
+    },
+    {
+      "offset": "0x11343",
+      "length": 20,
+      "description": "text Voltage"
+    },
+    {
+      "offset": "0x1136b",
+      "length": 20,
+      "description": "text Power"
+    },
+    {
+      "offset": "0x11393",
+      "length": 20,
+      "description": "text Step"
+    },
+    {
+      "offset": "0x113bb",
+      "length": 20,
+      "description": "text TEMP Calibration"
+    },
+    {
+      "offset": "0x113e5",
+      "length": 22,
+      "description": "text System set"
+    },
+    {
+      "offset": "0x11411",
+      "length": 22,
+      "description": "text Language"
+    },
+    {
+      "offset": "0x1143d",
+      "length": 22,
+      "description": "text Hand mode"
+    },
+    {
+      "offset": "0x11469",
+      "length": 22,
+      "description": "text Unit switch"
+    },
+    {
+      "offset": "0x11495",
+      "length": 22,
+      "description": "text Volume"
+    },
+    {
+      "offset": "0x114c1",
+      "length": 22,
+      "description": "text Brightness"
+    },
+    {
+      "offset": "0x114ed",
+      "length": 22,
+      "description": "text Roll set"
+    },
+    {
+      "offset": "0x11519",
+      "length": 22,
+      "description": "text Firmware update"
+    },
+    {
+      "offset": "0x11545",
+      "length": 22,
+      "description": "text About"
+    },
+    {
+      "offset": "0x11571",
+      "length": 22,
+      "description": "text Factory data reset"
+    },
+    {
+      "offset": "0x1159d",
+      "length": 22,
+      "description": "text Light intensity"
+    },
+    {
+      "offset": "0x115c7",
+      "length": 20,
+      "description": "text English"
+    },
+    {
+      "offset": "0x115ef",
+      "length": 20,
+      "description": "text Left"
+    },
+    {
+      "offset": "0x11617",
+      "length": 20,
+      "description": "text Right"
+    },
+    {
+      "offset": "0x11635",
+      "length": 10,
+      "description": "text Min"
+    },
+    {
+      "offset": "0x1163f",
+      "length": 10,
+      "description": "text ON "
+    },
+    {
+      "offset": "0x11649",
+      "length": 10,
+      "description": "text OFF"
+    },
+    {
+      "offset": "0x11667",
+      "length": 20,
+      "description": "text ON"
+    },
+    {
+      "offset": "0x1168f",
+      "length": 20,
+      "description": "text OFF"
+    },
+    {
+      "offset": "0x1172f",
+      "length": 20,
+      "description": "text BACK"
+    },
+    {
+      "offset": "0x1176c",
+      "length": 72,
+      "description": "text Do not touch the tip of the soldering iron. Press the OK KEY to start"
+    }
+  ],
+  "translations": [
+    {
+      "offset": "0x264c",
+      "english": "Set TEMP:",
+      "ukrainian": "ЗАД. Т:",
+      "encoded": "iAe. T:"
+    },
+    {
+      "offset": "0x2ad0",
+      "english": "Adaptive power",
+      "ukrainian": "АВТОПОТУЖН.",
+      "encoded": "ABTOnOTogH."
+    },
+    {
+      "offset": "0x2dc8",
+      "english": "Short circuit",
+      "ukrainian": "КОРОТКЕ ЗАМ.",
+      "encoded": "KOPOTKE iAM."
+    },
+    {
+      "offset": "0x2dd8",
+      "english": "Low voltage",
+      "ukrainian": "МАЛА НАПР.",
+      "encoded": "MAlA HAnP."
+    },
+    {
+      "offset": "0x3ea4",
+      "english": "firmware Upgrade",
+      "ukrainian": "ОНОВЛЕННЯ ПЗ",
+      "encoded": "OHOBlEHHv ni"
+    },
+    {
+      "offset": "0x915c",
+      "english": "As regards",
+      "ukrainian": "ПРО ПРИСТР.",
+      "encoded": "nPO nPjCTP."
+    },
+    {
+      "offset": "0x9168",
+      "english": "Brand:",
+      "ukrainian": "БРЕНД:",
+      "encoded": "bPEHe:"
+    },
+    {
+      "offset": "0x9170",
+      "english": "Model:",
+      "ukrainian": "МОДЕЛЬ:",
+      "encoded": "MOeElt:"
+    },
+    {
+      "offset": "0x9178",
+      "english": "Version:",
+      "ukrainian": "ВЕРСІЯ:",
+      "encoded": "BEPCIv:"
+    },
+    {
+      "offset": "0x93d4",
+      "english": "This will reset all",
+      "ukrainian": "БУДЕ СКИНУТО ВСІ",
+      "encoded": "boeE CKjHoTO BCI"
+    },
+    {
+      "offset": "0x93e8",
+      "english": "previous changes.",
+      "ukrainian": "ПОПЕРЕДНІ ЗМІНИ.",
+      "encoded": "nOnEPEeHI iMIHj."
+    },
+    {
+      "offset": "0x111b3",
+      "english": "Menu",
+      "ukrainian": "МЕНЮ",
+      "encoded": "MEHu"
+    },
+    {
+      "offset": "0x111db",
+      "english": "Sleep set",
+      "ukrainian": "РЕЖИМ СНУ",
+      "encoded": "PEgjM CHo"
+    },
+    {
+      "offset": "0x11203",
+      "english": "Handle set",
+      "ukrainian": "ПАЯЛЬНИК",
+      "encoded": "nAvltHjK"
+    },
+    {
+      "offset": "0x1122b",
+      "english": "System set",
+      "ukrainian": "СИСТЕМА",
+      "encoded": "CjCTEMA"
+    },
+    {
+      "offset": "0x11253",
+      "english": "Sleep set",
+      "ukrainian": "РЕЖИМ СНУ",
+      "encoded": "PEgjM CHo"
+    },
+    {
+      "offset": "0x1127b",
+      "english": "Sleep time",
+      "ukrainian": "ЧАС ДО СНУ",
+      "encoded": "qAC eO CHo"
+    },
+    {
+      "offset": "0x112a3",
+      "english": "Standby time",
+      "ukrainian": "ЧАС ОЧІКУВ.",
+      "encoded": "qAC OqIKoB."
+    },
+    {
+      "offset": "0x112cb",
+      "english": "Sleep TEMP",
+      "ukrainian": "ТЕМП. СНУ",
+      "encoded": "TEMn. CHo"
+    },
+    {
+      "offset": "0x112f3",
+      "english": "Handle set",
+      "ukrainian": "ПАЯЛЬНИК",
+      "encoded": "nAvltHjK"
+    },
+    {
+      "offset": "0x1131b",
+      "english": "Preset TEMP",
+      "ukrainian": "ПРЕСЕТИ Т.",
+      "encoded": "nPECETj T."
+    },
+    {
+      "offset": "0x11343",
+      "english": "Voltage",
+      "ukrainian": "НАПРУГА",
+      "encoded": "HAnPodA"
+    },
+    {
+      "offset": "0x1136b",
+      "english": "Power",
+      "ukrainian": "ПОТУЖН.",
+      "encoded": "nOTogH."
+    },
+    {
+      "offset": "0x11393",
+      "english": "Step",
+      "ukrainian": "КРОК",
+      "encoded": "KPOK"
+    },
+    {
+      "offset": "0x113bb",
+      "english": "TEMP Calibration",
+      "ukrainian": "КАЛІБРУВАННЯ Т.",
+      "encoded": "KAlIbPoBAHHv T."
+    },
+    {
+      "offset": "0x113e5",
+      "english": "System set",
+      "ukrainian": "СИСТЕМА",
+      "encoded": "CjCTEMA"
+    },
+    {
+      "offset": "0x11411",
+      "english": "Language",
+      "ukrainian": "МОВА",
+      "encoded": "MOBA"
+    },
+    {
+      "offset": "0x1143d",
+      "english": "Hand mode",
+      "ukrainian": "ОРІЄНТАЦІЯ",
+      "encoded": "OPIaHTApIv"
+    },
+    {
+      "offset": "0x11469",
+      "english": "Unit switch",
+      "ukrainian": "ОДИНИЦІ Т.",
+      "encoded": "OejHjpI T."
+    },
+    {
+      "offset": "0x11495",
+      "english": "Volume",
+      "ukrainian": "ЗВУК",
+      "encoded": "iBoK"
+    },
+    {
+      "offset": "0x114c1",
+      "english": "Brightness",
+      "ukrainian": "ЯСКРАВІСТЬ",
+      "encoded": "vCKPABICTt"
+    },
+    {
+      "offset": "0x114ed",
+      "english": "Roll set",
+      "ukrainian": "ПРОКРУТКА",
+      "encoded": "nPOKPoTKA"
+    },
+    {
+      "offset": "0x11519",
+      "english": "Firmware update",
+      "ukrainian": "ОНОВЛЕННЯ ПЗ",
+      "encoded": "OHOBlEHHv ni"
+    },
+    {
+      "offset": "0x11545",
+      "english": "About",
+      "ukrainian": "ПРО ПРИСТРІЙ",
+      "encoded": "nPO nPjCTPIk"
+    },
+    {
+      "offset": "0x11571",
+      "english": "Factory data reset",
+      "ukrainian": "СКИД. НАЛАШТ.",
+      "encoded": "CKje. HAlArT."
+    },
+    {
+      "offset": "0x1159d",
+      "english": "Light intensity",
+      "ukrainian": "ПІДСВІТКА",
+      "encoded": "nIeCBITKA"
+    },
+    {
+      "offset": "0x115c7",
+      "english": "English",
+      "ukrainian": "УКР.",
+      "encoded": "oKP."
+    },
+    {
+      "offset": "0x115ef",
+      "english": "Left",
+      "ukrainian": "ЛІВО",
+      "encoded": "lIBO"
+    },
+    {
+      "offset": "0x11617",
+      "english": "Right",
+      "ukrainian": "ПРАВО",
+      "encoded": "nPABO"
+    },
+    {
+      "offset": "0x11635",
+      "english": "Min",
+      "ukrainian": "ХВ.",
+      "encoded": "XB."
+    },
+    {
+      "offset": "0x1163f",
+      "english": "ON ",
+      "ukrainian": "УВ ",
+      "encoded": "oB "
+    },
+    {
+      "offset": "0x11649",
+      "english": "OFF",
+      "ukrainian": "ВИМ",
+      "encoded": "BjM"
+    },
+    {
+      "offset": "0x11667",
+      "english": "ON",
+      "ukrainian": "УВ",
+      "encoded": "oB"
+    },
+    {
+      "offset": "0x1168f",
+      "english": "OFF",
+      "ukrainian": "ВИМ",
+      "encoded": "BjM"
+    },
+    {
+      "offset": "0x1172f",
+      "english": "BACK",
+      "ukrainian": "НАЗАД",
+      "encoded": "HAiAe"
+    },
+    {
+      "offset": "0x1176c",
+      "english": "Do not touch the tip of the soldering iron. Press the OK KEY to start",
+      "ukrainian": "НЕ ТОРКАЙТЕСЬ ЖАЛА  ПАЯЛЬНИКА!          НАТИСНІТЬ OK ДЛЯ    ПОЧАТКУ",
+      "encoded": "HE TOPKAkTECt gAlA  nAvltHjKA!          HATjCHITt OK elv    nOqATKo"
+    }
+  ]
+}
