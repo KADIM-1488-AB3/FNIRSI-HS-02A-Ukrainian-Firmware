@@ -1,9 +1,9 @@
-# Публікація GitHub Release
+# Публікація GitHub Release — Beta 1.1
 
-Репозиторій уже створений. Для оформлення Beta 1.0 як офіційного GitHub pre-release потрібен GitHub CLI (gh) або вебінтерфейс GitHub.
+Патч і документація Beta 1.1 доступні в main. Для створення окремого GitHub prerelease/tag:
 
 ```sh
-gh release create v1.0.0-beta.1 --repo KADIM-1488-AB3/FNIRSI-HS-02A-Ukrainian-Firmware --title "Beta 1.0" --prerelease --target main --notes-file RELEASE_NOTES.md
+gh release create v1.1.0-beta.1 --repo KADIM-1488-AB3/FNIRSI-HS-02A-Ukrainian-Firmware --title "FNIRSI HS-02A UKR — Beta 1.1" --prerelease --target main --notes-file RELEASE_NOTES.md
 ```
 
-Виконайте команду з локальної копії репозиторію після авторизації `gh auth login`. Або відкрийте Releases → Draft a new release, створіть тег `v1.0.0-beta.1` для main, зазначте назву Beta 1.0, скопіюйте RELEASE_NOTES.md і позначте Set as a pre-release.
+Або [Draft a new release](https://github.com/KADIM-1488-AB3/FNIRSI-HS-02A-Ukrainian-Firmware/releases/new), тег `v1.1.0-beta.1`, target main, текст RELEASE_NOTES.md, Set as a pre-release. Не прикріплюйте повний BIN без дозволу правовласника.
