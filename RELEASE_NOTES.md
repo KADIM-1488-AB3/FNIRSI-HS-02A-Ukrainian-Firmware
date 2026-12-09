@@ -11,17 +11,17 @@
 - Після відключення живлення повторні цикли пройшли перевірку.
 - Патч перевіряє SHA-256 точного заводського образу та результату; розмір 71 724 байти, змінено 1 202 байти.
 
-## Як отримати
-Завантажте відповідний оригінальний BIN від виробника. Виконайте з кореня репозиторію:
+## Готовий архів
 
-```sh
-python3 beta-1.1/apply_patch.py APP_HS_02A_V2.1.1_260112.bin APP_HS_02A_V2.1.1_260112_UKR_BETA_1.1.bin
-```
+[Завантажити FNIRSI HS‑02A UKR Beta 1.1 FULL ZIP](https://github.com/KADIM-1488-AB3/FNIRSI-HS-02A-Ukrainian-Firmware/raw/refs/heads/full-firmware/downloads/FNIRSI_HS02A_UKR_Beta_1.1_FULL.zip) · [Файл у репозиторії](downloads/FNIRSI_HS02A_UKR_Beta_1.1_FULL.zip).
 
-Потрібен Python 3, без сторонніх бібліотек. Див. [README](README.md), [маніфест](beta-1.1/manifest.json) і [протокол 9/9 PASS](beta-1.1/TEST_REPORT.md).
+Архів містить локалізований BIN, контрольні суми, актуальну інструкцію та протокол тестування. Патч застосовувати не потрібно. Бінарний образ не змінено.
+
+- SHA‑256 ZIP: `421b1bc7f4b8caa164643ac495de8badbb270539b872c2522410b59b0dbc89db`
+- SHA‑256 BIN: `f70a1d760e22109babb22bfc68d46bee0164fa511a6c033105910ca4b9710528`
 
 ## Відомі обмеження
-Перевірено один фізичний пристрій за звітом автора. Довготривала експлуатація, інші апаратні ревізії та внутрішня контрольна сума Bootloader незалежно не верифіковані. Використано ASCII-слоти, а не повний Unicode; неперекладені латинські рядки можуть відображатися інакше. Це не офіційна прошивка FNIRSI. Збережіть заводський образ, не обходьте перевірки завантажувача, використовуйте інструкції виробника та не залишайте нагрітий паяльник без нагляду. Повні бінарні образи не розповсюджуються через непідтверджені права.
+Перевірено один фізичний пристрій за звітом автора. Довготривала експлуатація, інші апаратні ревізії та внутрішня контрольна сума Bootloader незалежно не верифіковані. Використано ASCII-слоти, а не повний Unicode; неперекладені латинські рядки можуть відображатися інакше. Це не офіційна прошивка FNIRSI. Збережіть заводський образ, не обходьте перевірки завантажувача, використовуйте інструкції виробника та не залишайте нагрітий паяльник без нагляду. Гілка `main` містить лише патч і документацію, без готового BIN.
 
 ## English summary
-Ukrainian localization for FNIRSI HS-02A, based on stock V2.1.1_260112. New Arimo Regular raster font and 46 localized text resources. All nine reported hardware regression checks passed, including motion-based wake-up, temperature stability and tested safety functions. BUG-001 no longer reproduces on this build; its exact root cause remains unknown. Patch-only beta; other hardware revisions and long-term reliability are not validated.
+Ukrainian localization for FNIRSI HS-02A, based on stock V2.1.1_260112. New Arimo Regular raster font and 46 localized text resources. All nine reported hardware regression checks passed, including motion-based wake-up, temperature stability and tested safety functions. BUG-001 no longer reproduces on this build; its exact root cause remains unknown. This branch contains the prebuilt beta archive; other hardware revisions and long-term reliability are not validated.
